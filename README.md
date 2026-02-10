@@ -1,2 +1,2 @@
-# interview_kotlin
+# interview-kotlin
 Basic project for Kotlin interview
